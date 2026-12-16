@@ -325,3 +325,6 @@ The idea for this variable was proposed by Swapnil Jaykar, Web Analytics Manager
 ## Open Source
 
 The **US Privacy Signals Variable** for GTM Server-Side is developed and maintained by the [Stape Team](https://stape.io/) under the Apache 2.0 license.
+
+### GTM Gallery Status
+🔴 Not listed
