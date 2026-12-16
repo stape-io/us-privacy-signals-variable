@@ -1,0 +1,5 @@
+homepage: 'https://stape.io/'
+documentation: 'https://github.com/stape-io/us-privacy-signals-variable'
+versions:
+  - sha: 3de76014559f4599d9decdd8633784e9d36ca890
+    changeNotes: Initial release.
